@@ -3,9 +3,9 @@
 [List of commands](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Commands-List)
 
 **General**  
-[ping](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Ping-Command)
-[csc modulelist](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Module-List-Command)
-[csc modulehelp](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Module-Help-Command)
+[ping](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Commands/General/Ping-Command)  
+[csc modulelist](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Commands/General/Module-List-Command)  
+[csc modulehelp](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Commands/General/Module-Help-Command)  
 
 **Logging**  
 _WIP_
