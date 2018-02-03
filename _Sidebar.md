@@ -1,4 +1,6 @@
-Commands List
+# Commands  
+
+[List of commands](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Commands-List)
 
 **General**  
 _WIP_
