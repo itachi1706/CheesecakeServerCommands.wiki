@@ -1,11 +1,9 @@
 Below are the list of commands you can execute on the server
 
-**Main Commands**  
+**Main/General Commands**  
 *  csc modulehelp  
 *  csc list 
-
-**Miscellaneous Commands**
-* ping 
+*  ping 
 
 **Logger Commands**  
 *  ccl help  

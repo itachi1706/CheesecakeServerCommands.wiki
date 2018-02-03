@@ -3,7 +3,7 @@ Sample Command
 
 # Usage and arguments explainations  
 `/sample <player>`  
-player - Player Name
+*player* - Player Name
 
 # Results  
 NIL
