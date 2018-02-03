@@ -4,7 +4,7 @@ Below are the list of commands you can execute on the server
 *  csc modulehelp  
 *  csc list 
 
-** Miscellaneous Commands **
+** Miscellaneous Commands**
 * ping 
 
 **Logger Commands**  
