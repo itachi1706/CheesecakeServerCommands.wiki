@@ -1,9 +1,9 @@
 Below are the list of commands you can execute on the server
 
 **Main/General Commands**  
-*  csc modulehelp  
-*  csc list 
-*  ping 
+*  [csc modulehelp](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Module-Help-Command)   
+*  [csc list](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Module-List-Command)   
+*  [ping](https://github.com/itachi1706/CheesecakeServerCommands/wiki/Ping-Command)  
 
 **Logger Commands**  
 *  ccl help  
