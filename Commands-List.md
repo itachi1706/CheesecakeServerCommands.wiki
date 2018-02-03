@@ -9,7 +9,6 @@ Below are the list of commands you can execute on the server
 
 **Logger Commands**  
 *  ccl help  
-*  ccl test  
 *  ccl lastknownusername  
 *  ccl viewlogins  
 *  ccl delloginhistory  
